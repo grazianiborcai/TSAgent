@@ -10,7 +10,7 @@ import { LogLevel } from '@azure/msal-browser';
      auth: {
          clientId: '717ff7de-e840-41db-bf45-e43dc4f3680e', // This is the ONLY mandatory field that you need to supply.
          authority: 'https://login.microsoftonline.com/72f988bf-86f1-41af-91ab-2d7cd011db47', // Replace the placeholder with your tenant info
-         redirectUri: 'http://localhost:5173', // Points to window.location.origin. You must register this URI on Microsoft Entra admin center/App Registration.
+         redirectUri: 'https://delightful-smoke-0cca1a31e.3.azurestaticapps.net', // Points to window.location.origin. You must register this URI on Microsoft Entra admin center/App Registration.
          postLogoutRedirectUri: '/', // Indicates the page to navigate after logout.
          navigateToLoginRequestUrl: false, // If "true", will navigate back to the original request location before processing the auth code response.
      },
